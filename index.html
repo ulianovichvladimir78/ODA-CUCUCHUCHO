@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Lectura sincronizada | ODA</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <div class="header">
+      <h1 class="h-title" id="screenTitle">Lectura sincronizada | ODA</h1>
+      <div id="stdHeader"></div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2 id="leftCardTitle">—</h2>
+        <div id="leftCardBody"></div>
+
+        <div id="playerRow" style="margin-top:10px;">
+          <div class="player">
+            <audio id="audio" controls preload="metadata"></audio>
+            <div class="muted">Tiempo: <span id="timeNow">00:00</span> / <span id="timeTotal">00:00</span></div>
+          </div>
+        </div>
+
+        <div id="phrasesBox" class="phrases" style="display:none;">
+          <div id="phrases"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 id="rightCardTitle">—</h2>
+        <div class="imageBox">
+          <img id="mainImage" src="assets/img/031-01.jpg" alt="Ilustración"/>
+        </div>
+        <div id="rightCardBody" style="margin-top:10px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footerMarks">
+    <img class="watermark" src="assets/img/escudo.png" alt="Escudo"/>
+    <img class="signature" src="assets/img/firma.png" alt="Firma"/>
+    <div class="credit">Autor: El Ruso</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
